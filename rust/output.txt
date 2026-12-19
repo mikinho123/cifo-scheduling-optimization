@@ -1,0 +1,5491 @@
+--- Generation 1 ---
+Fitness:                    -11900.00
+Distributed Workers:        5
+Consecutive Shifts:         24
+Shifts in 2 Days:           0
+Shifts Not Filled:          46
+Holidays Violated:          1
+Skilled Shifts Failed:      3
+Preferences Met:            70
+Preferences Not Met:        106
+
+--- Generation 2 ---
+Fitness:                    -11100.00
+Distributed Workers:        5
+Consecutive Shifts:         27
+Shifts in 2 Days:           2
+Shifts Not Filled:          42
+Holidays Violated:          0
+Skilled Shifts Failed:      3
+Preferences Met:            79
+Preferences Not Met:        97
+
+--- Generation 3 ---
+Fitness:                    -11100.00
+Distributed Workers:        5
+Consecutive Shifts:         27
+Shifts in 2 Days:           2
+Shifts Not Filled:          42
+Holidays Violated:          0
+Skilled Shifts Failed:      3
+Preferences Met:            79
+Preferences Not Met:        97
+
+--- Generation 4 ---
+Fitness:                    -10700.00
+Distributed Workers:        5
+Consecutive Shifts:         28
+Shifts in 2 Days:           2
+Shifts Not Filled:          41
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            74
+Preferences Not Met:        102
+
+--- Generation 5 ---
+Fitness:                    -10200.00
+Distributed Workers:        4
+Consecutive Shifts:         26
+Shifts in 2 Days:           2
+Shifts Not Filled:          38
+Holidays Violated:          0
+Skilled Shifts Failed:      0
+Preferences Met:            79
+Preferences Not Met:        97
+
+--- Generation 6 ---
+Fitness:                    -10200.00
+Distributed Workers:        4
+Consecutive Shifts:         26
+Shifts in 2 Days:           2
+Shifts Not Filled:          38
+Holidays Violated:          0
+Skilled Shifts Failed:      0
+Preferences Met:            79
+Preferences Not Met:        97
+
+--- Generation 7 ---
+Fitness:                    -9200.00
+Distributed Workers:        4
+Consecutive Shifts:         20
+Shifts in 2 Days:           0
+Shifts Not Filled:          36
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 8 ---
+Fitness:                    -9200.00
+Distributed Workers:        4
+Consecutive Shifts:         20
+Shifts in 2 Days:           0
+Shifts Not Filled:          36
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 9 ---
+Fitness:                    -9200.00
+Distributed Workers:        4
+Consecutive Shifts:         20
+Shifts in 2 Days:           0
+Shifts Not Filled:          36
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 10 ---
+Fitness:                    -9200.00
+Distributed Workers:        4
+Consecutive Shifts:         20
+Shifts in 2 Days:           0
+Shifts Not Filled:          36
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 11 ---
+Fitness:                    -8700.00
+Distributed Workers:        4
+Consecutive Shifts:         13
+Shifts in 2 Days:           0
+Shifts Not Filled:          38
+Holidays Violated:          0
+Skilled Shifts Failed:      0
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 12 ---
+Fitness:                    -8700.00
+Distributed Workers:        4
+Consecutive Shifts:         13
+Shifts in 2 Days:           0
+Shifts Not Filled:          38
+Holidays Violated:          0
+Skilled Shifts Failed:      0
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 13 ---
+Fitness:                    -8000.00
+Distributed Workers:        5
+Consecutive Shifts:         23
+Shifts in 2 Days:           1
+Shifts Not Filled:          34
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 14 ---
+Fitness:                    -8000.00
+Distributed Workers:        5
+Consecutive Shifts:         23
+Shifts in 2 Days:           1
+Shifts Not Filled:          34
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 15 ---
+Fitness:                    -8000.00
+Distributed Workers:        5
+Consecutive Shifts:         23
+Shifts in 2 Days:           1
+Shifts Not Filled:          34
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 16 ---
+Fitness:                    -8000.00
+Distributed Workers:        5
+Consecutive Shifts:         23
+Shifts in 2 Days:           1
+Shifts Not Filled:          34
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 17 ---
+Fitness:                    -8000.00
+Distributed Workers:        5
+Consecutive Shifts:         23
+Shifts in 2 Days:           1
+Shifts Not Filled:          34
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 18 ---
+Fitness:                    -8000.00
+Distributed Workers:        4
+Consecutive Shifts:         20
+Shifts in 2 Days:           1
+Shifts Not Filled:          31
+Holidays Violated:          0
+Skilled Shifts Failed:      3
+Preferences Met:            79
+Preferences Not Met:        97
+
+--- Generation 19 ---
+Fitness:                    -6700.00
+Distributed Workers:        5
+Consecutive Shifts:         19
+Shifts in 2 Days:           3
+Shifts Not Filled:          31
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            65
+Preferences Not Met:        111
+
+--- Generation 20 ---
+Fitness:                    -6700.00
+Distributed Workers:        5
+Consecutive Shifts:         19
+Shifts in 2 Days:           3
+Shifts Not Filled:          31
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            65
+Preferences Not Met:        111
+
+--- Generation 21 ---
+Fitness:                    -6700.00
+Distributed Workers:        5
+Consecutive Shifts:         19
+Shifts in 2 Days:           3
+Shifts Not Filled:          31
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            65
+Preferences Not Met:        111
+
+--- Generation 22 ---
+Fitness:                    -6700.00
+Distributed Workers:        5
+Consecutive Shifts:         19
+Shifts in 2 Days:           3
+Shifts Not Filled:          31
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            65
+Preferences Not Met:        111
+
+--- Generation 23 ---
+Fitness:                    -6700.00
+Distributed Workers:        5
+Consecutive Shifts:         19
+Shifts in 2 Days:           3
+Shifts Not Filled:          31
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            65
+Preferences Not Met:        111
+
+--- Generation 24 ---
+Fitness:                    -6300.00
+Distributed Workers:        5
+Consecutive Shifts:         20
+Shifts in 2 Days:           2
+Shifts Not Filled:          29
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            70
+Preferences Not Met:        106
+
+--- Generation 25 ---
+Fitness:                    -6300.00
+Distributed Workers:        5
+Consecutive Shifts:         20
+Shifts in 2 Days:           2
+Shifts Not Filled:          29
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            70
+Preferences Not Met:        106
+
+--- Generation 26 ---
+Fitness:                    -6300.00
+Distributed Workers:        4
+Consecutive Shifts:         13
+Shifts in 2 Days:           2
+Shifts Not Filled:          28
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            74
+Preferences Not Met:        102
+
+--- Generation 27 ---
+Fitness:                    -6200.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           0
+Shifts Not Filled:          33
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 28 ---
+Fitness:                    -5200.00
+Distributed Workers:        5
+Consecutive Shifts:         13
+Shifts in 2 Days:           1
+Shifts Not Filled:          28
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            70
+Preferences Not Met:        106
+
+--- Generation 29 ---
+Fitness:                    -5100.00
+Distributed Workers:        5
+Consecutive Shifts:         19
+Shifts in 2 Days:           0
+Shifts Not Filled:          26
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 30 ---
+Fitness:                    -3600.00
+Distributed Workers:        5
+Consecutive Shifts:         13
+Shifts in 2 Days:           0
+Shifts Not Filled:          23
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            74
+Preferences Not Met:        102
+
+--- Generation 31 ---
+Fitness:                    -3600.00
+Distributed Workers:        5
+Consecutive Shifts:         13
+Shifts in 2 Days:           0
+Shifts Not Filled:          23
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            74
+Preferences Not Met:        102
+
+--- Generation 32 ---
+Fitness:                    -3600.00
+Distributed Workers:        5
+Consecutive Shifts:         13
+Shifts in 2 Days:           0
+Shifts Not Filled:          23
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            74
+Preferences Not Met:        102
+
+--- Generation 33 ---
+Fitness:                    -3600.00
+Distributed Workers:        5
+Consecutive Shifts:         13
+Shifts in 2 Days:           0
+Shifts Not Filled:          23
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            74
+Preferences Not Met:        102
+
+--- Generation 34 ---
+Fitness:                    -3300.00
+Distributed Workers:        5
+Consecutive Shifts:         10
+Shifts in 2 Days:           0
+Shifts Not Filled:          23
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 35 ---
+Fitness:                    -3300.00
+Distributed Workers:        5
+Consecutive Shifts:         10
+Shifts in 2 Days:           0
+Shifts Not Filled:          23
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 36 ---
+Fitness:                    -3000.00
+Distributed Workers:        5
+Consecutive Shifts:         16
+Shifts in 2 Days:           0
+Shifts Not Filled:          20
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            75
+Preferences Not Met:        101
+
+--- Generation 37 ---
+Fitness:                    -2900.00
+Distributed Workers:        5
+Consecutive Shifts:         12
+Shifts in 2 Days:           0
+Shifts Not Filled:          21
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 38 ---
+Fitness:                    -2600.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           0
+Shifts Not Filled:          21
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            65
+Preferences Not Met:        111
+
+--- Generation 39 ---
+Fitness:                    -2600.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           0
+Shifts Not Filled:          21
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            65
+Preferences Not Met:        111
+
+--- Generation 40 ---
+Fitness:                    -2600.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           0
+Shifts Not Filled:          21
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            65
+Preferences Not Met:        111
+
+--- Generation 41 ---
+Fitness:                    -2000.00
+Distributed Workers:        4
+Consecutive Shifts:         12
+Shifts in 2 Days:           0
+Shifts Not Filled:          16
+Holidays Violated:          0
+Skilled Shifts Failed:      0
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 42 ---
+Fitness:                    -1400.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           0
+Shifts Not Filled:          17
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            67
+Preferences Not Met:        109
+
+--- Generation 43 ---
+Fitness:                    -1200.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           0
+Shifts Not Filled:          17
+Holidays Violated:          0
+Skilled Shifts Failed:      0
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 44 ---
+Fitness:                    -1200.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           0
+Shifts Not Filled:          17
+Holidays Violated:          0
+Skilled Shifts Failed:      0
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 45 ---
+Fitness:                    -900.00
+Distributed Workers:        5
+Consecutive Shifts:         12
+Shifts in 2 Days:           1
+Shifts Not Filled:          14
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 46 ---
+Fitness:                    -800.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           1
+Shifts Not Filled:          14
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            69
+Preferences Not Met:        107
+
+--- Generation 47 ---
+Fitness:                    -800.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           1
+Shifts Not Filled:          14
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            69
+Preferences Not Met:        107
+
+--- Generation 48 ---
+Fitness:                    -300.00
+Distributed Workers:        5
+Consecutive Shifts:         10
+Shifts in 2 Days:           0
+Shifts Not Filled:          13
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 49 ---
+Fitness:                    -300.00
+Distributed Workers:        5
+Consecutive Shifts:         10
+Shifts in 2 Days:           0
+Shifts Not Filled:          13
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 50 ---
+Fitness:                    -300.00
+Distributed Workers:        5
+Consecutive Shifts:         10
+Shifts in 2 Days:           0
+Shifts Not Filled:          13
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 51 ---
+Fitness:                    -100.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           0
+Shifts Not Filled:          12
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 52 ---
+Fitness:                    -100.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           0
+Shifts Not Filled:          12
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 53 ---
+Fitness:                    -100.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           0
+Shifts Not Filled:          12
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 54 ---
+Fitness:                    -100.00
+Distributed Workers:        4
+Consecutive Shifts:         12
+Shifts in 2 Days:           0
+Shifts Not Filled:          9
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            75
+Preferences Not Met:        101
+
+--- Generation 55 ---
+Fitness:                    -100.00
+Distributed Workers:        4
+Consecutive Shifts:         12
+Shifts in 2 Days:           0
+Shifts Not Filled:          9
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            75
+Preferences Not Met:        101
+
+--- Generation 56 ---
+Fitness:                    200.00
+Distributed Workers:        5
+Consecutive Shifts:         11
+Shifts in 2 Days:           0
+Shifts Not Filled:          11
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            74
+Preferences Not Met:        102
+
+--- Generation 57 ---
+Fitness:                    300.00
+Distributed Workers:        5
+Consecutive Shifts:         7
+Shifts in 2 Days:           0
+Shifts Not Filled:          12
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 58 ---
+Fitness:                    1000.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          9
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 59 ---
+Fitness:                    1000.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          9
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 60 ---
+Fitness:                    1000.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          9
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 61 ---
+Fitness:                    1000.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          9
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 62 ---
+Fitness:                    1000.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          9
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            69
+Preferences Not Met:        107
+
+--- Generation 63 ---
+Fitness:                    1300.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          8
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            69
+Preferences Not Met:        107
+
+--- Generation 64 ---
+Fitness:                    1600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          7
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            75
+Preferences Not Met:        101
+
+--- Generation 65 ---
+Fitness:                    2200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          6
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 66 ---
+Fitness:                    2200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          6
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 67 ---
+Fitness:                    2200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          6
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 68 ---
+Fitness:                    2200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          6
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 69 ---
+Fitness:                    2200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          6
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 70 ---
+Fitness:                    2200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          6
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 71 ---
+Fitness:                    2200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          6
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 72 ---
+Fitness:                    2200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          6
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 73 ---
+Fitness:                    2200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          6
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 74 ---
+Fitness:                    2200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          6
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 75 ---
+Fitness:                    2400.00
+Distributed Workers:        5
+Consecutive Shifts:         10
+Shifts in 2 Days:           0
+Shifts Not Filled:          4
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            70
+Preferences Not Met:        106
+
+--- Generation 76 ---
+Fitness:                    2400.00
+Distributed Workers:        5
+Consecutive Shifts:         10
+Shifts in 2 Days:           0
+Shifts Not Filled:          4
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            70
+Preferences Not Met:        106
+
+--- Generation 77 ---
+Fitness:                    2400.00
+Distributed Workers:        5
+Consecutive Shifts:         10
+Shifts in 2 Days:           0
+Shifts Not Filled:          4
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            70
+Preferences Not Met:        106
+
+--- Generation 78 ---
+Fitness:                    2400.00
+Distributed Workers:        5
+Consecutive Shifts:         10
+Shifts in 2 Days:           0
+Shifts Not Filled:          4
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            70
+Preferences Not Met:        106
+
+--- Generation 79 ---
+Fitness:                    2400.00
+Distributed Workers:        5
+Consecutive Shifts:         10
+Shifts in 2 Days:           0
+Shifts Not Filled:          4
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            70
+Preferences Not Met:        106
+
+--- Generation 80 ---
+Fitness:                    2400.00
+Distributed Workers:        5
+Consecutive Shifts:         10
+Shifts in 2 Days:           0
+Shifts Not Filled:          4
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            70
+Preferences Not Met:        106
+
+--- Generation 81 ---
+Fitness:                    2500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          5
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 82 ---
+Fitness:                    2700.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          4
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 83 ---
+Fitness:                    2700.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          4
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 84 ---
+Fitness:                    3100.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          3
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            69
+Preferences Not Met:        107
+
+--- Generation 85 ---
+Fitness:                    3100.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          3
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            69
+Preferences Not Met:        107
+
+--- Generation 86 ---
+Fitness:                    3100.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          3
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            69
+Preferences Not Met:        107
+
+--- Generation 87 ---
+Fitness:                    3100.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          3
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            69
+Preferences Not Met:        107
+
+--- Generation 88 ---
+Fitness:                    3100.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          3
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            69
+Preferences Not Met:        107
+
+--- Generation 89 ---
+Fitness:                    3100.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          3
+Holidays Violated:          0
+Skilled Shifts Failed:      1
+Preferences Met:            69
+Preferences Not Met:        107
+
+--- Generation 90 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 91 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 92 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 93 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 94 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 95 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 96 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 97 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 98 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 99 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 100 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 101 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 102 ---
+Fitness:                    3200.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            71
+Preferences Not Met:        105
+
+--- Generation 103 ---
+Fitness:                    3300.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          1
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 104 ---
+Fitness:                    3300.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          1
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 105 ---
+Fitness:                    3300.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          1
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 106 ---
+Fitness:                    3300.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          1
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 107 ---
+Fitness:                    3300.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          2
+Holidays Violated:          1
+Skilled Shifts Failed:      1
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 108 ---
+Fitness:                    3300.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 109 ---
+Fitness:                    3300.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 110 ---
+Fitness:                    3400.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 111 ---
+Fitness:                    3400.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 112 ---
+Fitness:                    3400.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 113 ---
+Fitness:                    3400.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 114 ---
+Fitness:                    3400.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 115 ---
+Fitness:                    3400.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 116 ---
+Fitness:                    3400.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 117 ---
+Fitness:                    3400.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 118 ---
+Fitness:                    3400.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 119 ---
+Fitness:                    3400.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 120 ---
+Fitness:                    3400.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 121 ---
+Fitness:                    3500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 122 ---
+Fitness:                    3500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 123 ---
+Fitness:                    3500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 124 ---
+Fitness:                    3500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 125 ---
+Fitness:                    3500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 126 ---
+Fitness:                    3500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 127 ---
+Fitness:                    3500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 128 ---
+Fitness:                    3500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 129 ---
+Fitness:                    3500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 130 ---
+Fitness:                    3500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 131 ---
+Fitness:                    3500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 132 ---
+Fitness:                    3500.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          1
+Holidays Violated:          0
+Skilled Shifts Failed:      2
+Preferences Met:            72
+Preferences Not Met:        104
+
+--- Generation 133 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 134 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 135 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 136 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 137 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 138 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 139 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 140 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 141 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 142 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 143 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 144 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 145 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 146 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 147 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 148 ---
+Fitness:                    3600.00
+Distributed Workers:        5
+Consecutive Shifts:         9
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 149 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 150 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 151 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 152 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 153 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 154 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 155 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 156 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 157 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 158 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 159 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 160 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 161 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 162 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 163 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 164 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 165 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 166 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 167 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 168 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 169 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 170 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 171 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 172 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 173 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 174 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 175 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 176 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 177 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 178 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 179 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 180 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 181 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 182 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 183 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 184 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 185 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 186 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 187 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 188 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 189 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 190 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 191 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 192 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 193 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 194 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 195 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 196 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 197 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 198 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 199 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 200 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 201 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 202 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 203 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 204 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 205 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 206 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 207 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 208 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 209 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 210 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 211 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 212 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 213 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 214 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 215 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 216 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 217 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 218 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 219 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 220 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 221 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 222 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 223 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 224 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 225 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 226 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 227 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 228 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 229 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 230 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 231 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 232 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 233 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 234 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 235 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 236 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 237 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 238 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 239 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 240 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 241 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 242 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 243 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 244 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 245 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 246 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 247 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 248 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 249 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 250 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 251 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 252 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 253 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 254 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 255 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 256 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 257 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 258 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 259 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 260 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 261 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 262 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 263 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 264 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 265 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 266 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 267 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 268 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 269 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 270 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 271 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 272 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 273 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 274 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 275 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 276 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 277 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 278 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 279 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 280 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 281 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 282 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 283 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 284 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 285 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 286 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 287 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 288 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 289 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 290 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 291 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 292 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 293 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 294 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 295 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 296 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 297 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 298 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 299 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 300 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 301 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 302 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 303 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 304 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 305 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 306 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 307 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 308 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 309 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 310 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 311 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 312 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 313 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 314 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 315 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 316 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 317 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 318 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 319 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 320 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 321 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 322 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 323 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 324 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 325 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 326 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 327 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 328 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 329 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 330 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 331 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 332 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 333 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 334 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 335 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 336 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 337 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 338 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 339 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 340 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 341 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 342 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 343 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 344 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 345 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 346 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 347 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 348 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 349 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 350 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 351 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 352 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 353 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 354 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 355 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 356 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 357 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 358 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 359 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 360 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 361 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 362 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 363 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 364 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 365 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 366 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 367 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 368 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 369 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 370 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 371 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 372 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 373 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 374 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 375 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 376 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 377 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 378 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 379 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 380 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 381 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 382 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 383 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 384 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 385 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 386 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 387 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 388 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 389 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 390 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 391 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 392 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 393 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 394 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 395 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 396 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 397 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 398 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 399 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 400 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 401 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 402 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 403 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 404 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 405 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 406 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 407 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 408 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 409 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 410 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 411 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 412 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 413 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 414 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 415 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 416 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 417 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 418 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 419 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 420 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 421 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 422 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 423 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 424 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 425 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 426 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 427 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 428 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 429 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 430 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 431 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 432 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 433 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 434 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 435 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 436 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 437 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 438 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 439 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 440 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 441 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 442 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 443 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 444 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 445 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 446 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 447 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 448 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 449 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 450 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 451 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 452 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 453 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 454 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 455 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 456 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 457 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 458 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 459 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 460 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 461 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 462 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 463 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 464 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 465 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 466 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 467 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 468 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 469 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 470 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 471 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 472 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 473 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 474 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 475 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 476 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 477 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 478 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 479 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 480 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 481 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 482 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 483 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 484 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 485 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 486 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 487 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 488 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 489 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 490 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 491 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 492 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 493 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 494 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 495 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 496 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 497 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 498 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+--- Generation 499 ---
+Fitness:                    3700.00
+Distributed Workers:        5
+Consecutive Shifts:         8
+Shifts in 2 Days:           0
+Shifts Not Filled:          0
+Holidays Violated:          1
+Skilled Shifts Failed:      2
+Preferences Met:            73
+Preferences Not Met:        103
+
+Early stopping at generation 499 — no improvement for 350 generations.
+Plot saved to evolution_plot.png
